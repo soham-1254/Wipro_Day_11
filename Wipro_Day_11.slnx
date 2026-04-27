@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Wipro_Day_11.Tests/Wipro_Day_11.Tests.csproj" />
+  <Project Path="Wipro_Day_11/Wipro_Day_11.csproj" />
+</Solution>
